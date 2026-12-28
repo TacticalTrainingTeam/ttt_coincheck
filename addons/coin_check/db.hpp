@@ -174,3 +174,69 @@ class GVAR(coin_27): GVAR(coin_base) {
     uid = "76561198253799277";
     displayName = "Coin (LittleBassman)";
 };
+
+class GVAR(coin_28): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198043435836";
+    displayName = "Coin (Reimchen)";
+};
+
+class GVAR(coin_29): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198159016103";
+    displayName = "Coin (RuebenKarl)";
+};
+
+class GVAR(coin_30): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198073150242";
+    displayName = "Coin (Daud)";
+};
+
+class GVAR(coin_31): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561199095500107";
+    displayName = "Coin (Inukas)";
+};
+
+class GVAR(coin_32): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198147669434";
+    displayName = "Coin (Murwan)";
+};
+
+class GVAR(coin_33): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198032104775";
+    displayName = "Coin (ToBbE_20)";
+};
+
+class GVAR(coin_34): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198309349066";
+    displayName = "Coin (Max Wolfenstein)";
+};
+
+class GVAR(coin_35): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198088815624";
+    displayName = "Coin (Colin)";
+};
+
+class GVAR(coin_36): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198011917202";
+    displayName = "Coin (Rederrich)";
+};
+
+class GVAR(coin_37): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198033368062";
+    displayName = "Coin (Eisenschwein)";
+};
+
+class GVAR(coin_38): GVAR(coin_base) {
+    scope = 1;
+    uid = "76561198171118457";
+    displayName = "Coin (LottaCats)";
+};
